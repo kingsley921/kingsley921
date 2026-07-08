@@ -1,16 +1,53 @@
-## Hi there 👋
+# Hi, i'm kingsley Udoh
 
-<!--
-**kingsley921/kingsley921** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## about me
+i am a cyber security student at niit Port Harcourt, passionate about offensive cyber-security
+i enjoy building practical cyberseccurity project that demonstrate real-world skills in:
+-Penetration testing
+-Malware analysis
+-Digital analysis
+-Osint
+-Threat hunting
+-Social engineering
+-Vulnerability assesment
+-Governance risk and Compliances
 
-Here are some ideas to get you started:
+##PROJECT
+| PROJECT | DESCRIPTION | RESPOSITORY |
+|---------|-------------|-------------|
+| OSINT INVESTIGATION | CONDUCTED AN OSINT | COMING SOON |
+| log Analysis | Analyzed IIS and windows events logs to identify attacks | coming soon |
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## skills
+### Operating systems
+-windows
+-linux
+
+### Networking
+-TCP/IP
+-DNS
+-HTTP
+-FTP
+-SSH
+
+### Cybersecurity Tools
+-Nmap
+-Wireshark
+-Burp Suite
+-Splunk
+-Metasploit
+-Git
+-GitHub
+
+##Certifications
+-ISC2 CC
+-CompTIA security+ (in progress)
+
+##Education
+NIIT Port Harcourt
+(cybersecurity Program)
+(Tonyinforsec mentorship/intentship program
+
+##Contact
+Email 
+Youtube
