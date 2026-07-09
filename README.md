@@ -12,7 +12,7 @@ i enjoy building practical cyberseccurity project that demonstrate real-world sk
 -Vulnerability assesment
 -Governance risk and Compliances
 
-##PROJECT
+## PROJECT
 | PROJECT | DESCRIPTION | RESPOSITORY |
 |---------|-------------|-------------|
 | OSINT INVESTIGATION | CONDUCTED AN OSINT | COMING SOON |
@@ -20,34 +20,34 @@ i enjoy building practical cyberseccurity project that demonstrate real-world sk
 
 ## skills
 ### Operating systems
--windows
--linux
+- windows
+- linux
 
 ### Networking
--TCP/IP
--DNS
--HTTP
--FTP
--SSH
+- TCP/IP
+- DNS
+- HTTP
+- FTP
+- SSH
 
-### Cybersecurity Tools
--Nmap
--Wireshark
--Burp Suite
--Splunk
--Metasploit
--Git
--GitHub
+## Cybersecurity Tools
+- Nmap
+- Wireshark
+- Burp Suite
+- Splunk
+- Metasploit
+- Git
+- GitHub
 
-##Certifications
--ISC2 CC
--CompTIA security+ (in progress)
+## Certifications
+- ISC2 CC
+- CompTIA security+ (in progress)
 
-##Education
+## Education
 NIIT Port Harcourt
 (cybersecurity Program)
 (Tonyinforsec mentorship/intentship program
 
-##Contact
+## Contact
 Email 
 Youtube
